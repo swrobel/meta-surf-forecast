@@ -220,103 +220,103 @@
   dependencies:
     "@rspack/binding" "2.3.7"
 
-"@rspack/dev-middleware@^2.0.6":
-  version "2.0.6"
-  resolved "https://registry.yarnpkg.com/@rspack/dev-middleware/-/dev-middleware-2.0.6.tgz#4a266e506b3be4093c5e55f68e81c7669480e974"
-  integrity sha512-Rcx7dlDZQ9ddUJGuutFvnSeAKl+ZOc1fnC3htibs8yew3zMD9VgvSUe4MAwEn94Gb390l5heA+s/j5KhoSG5MQ==
+"@rspack/dev-middleware@^2.0.7":
+  version "2.0.7"
+  resolved "https://registry.yarnpkg.com/@rspack/dev-middleware/-/dev-middleware-2.0.7.tgz#2b906a0f1b3f82c9a0b42fbd2f204bf2e8c7f725"
+  integrity sha512-lavjRx3Gb3oGBkZH5Oici7Bwf5JFRphJ7/fFt5LfOSn+GrORbk420jxLlexGvtdJ4G/zKLVWY3gVRzW5XoBQCQ==
 
 "@rspack/dev-server@^2.0.1":
-  version "2.2.3"
-  resolved "https://registry.yarnpkg.com/@rspack/dev-server/-/dev-server-2.2.3.tgz#ab7c46a7f537e8a9b2f27f05775b7881564bd691"
-  integrity sha512-MGv34e1xJaTLUUNVMFv5t1jKAO91POds8Tr0dg65XEO7a3BT3Vyw4XqfQEV9JmwZSg/6kw0NzfcDZz+ZxtN/9Q==
+  version "2.2.5"
+  resolved "https://registry.yarnpkg.com/@rspack/dev-server/-/dev-server-2.2.5.tgz#0241d2b9fca38902ee6e00958ec255f378659cb7"
+  integrity sha512-81MJm2gIogWLFC72KDRcdUbx0UU42QPmRWMPqQiLzu2cV9vaWJXOYUaspYkvUKHRPNE3hQUQUGnLxW1+yLjG4Q==
   dependencies:
-    "@rspack/dev-middleware" "^2.0.6"
+    "@rspack/dev-middleware" "^2.0.7"
 
 "@rspack/lite-tapable@^1.0.1":
-  version "1.3.0"
-  resolved "https://registry.yarnpkg.com/@rspack/lite-tapable/-/lite-tapable-1.3.0.tgz#288c7d3df6b9815c71e7895fbabfe296a38f6195"
-  integrity sha512-YQLaGRltBp5wzh9ee7PMmh1pErbx0E3zDlfO4K3iQpsEcJcBcgj3+9gq6/wqB/zbXbluoWoRCvL+odkft/Qt3A==
+  version "1.3.1"
+  resolved "https://registry.yarnpkg.com/@rspack/lite-tapable/-/lite-tapable-1.3.1.tgz#60c1206101c979dc43f67a764351c0006b8371bc"
+  integrity sha512-xTXPYBJ+lcZ37oFagymrXBgXW1OjnH7TyTZ0djJDKu+izNTLxv3KHKqgBsUIATJ699qWl3onPP0EixT5Ox3m5Q==
 
-"@swc/core-darwin-arm64@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-darwin-arm64/-/core-darwin-arm64-1.16.31.tgz#e2c431f8b69ee66d22f973cc50ea61cb445a8ccc"
-  integrity sha512-F9jcVCyk1qUmmDI0WRGvof4AE29XmDQo+fL+u6EceMWNMJZV68g1FZfnnSWBFLBTmPfiJD+iJI+nS2S1z97oHA==
+"@swc/core-darwin-arm64@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-darwin-arm64/-/core-darwin-arm64-1.16.32.tgz#3a2410864bc165bbafc8c2c6e7c1dcea71c07b66"
+  integrity sha512-9KXC4ynhUASF2ZNGiALlGm52bcpSc/Fi9AVBdCDE75gHkxnE2n7pJkzLJ9MQb7AX3tNhobUtirfw93/lQOQtYA==
 
-"@swc/core-darwin-x64@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-darwin-x64/-/core-darwin-x64-1.16.31.tgz#7e5160b765c220f45656e4326289c0a88482f6a6"
-  integrity sha512-mBTOiapeW0E1OekY+xogzzf8FY5yvSrRERxoFzig5Ojw1PjBZhdghFmW8JwxszBXUvlDTKtUp6s6CrmDwc8CQg==
+"@swc/core-darwin-x64@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-darwin-x64/-/core-darwin-x64-1.16.32.tgz#2108709ec2d413e0be7f68412efdc7279765145c"
+  integrity sha512-6VfUZ73LZpih0ZhmOXeJ2tK4DPqkbzOI/beOY7s2r3btbwuWF21+186jrsg5X/CPKCWpzH0DGKUOLQwZX4Ec3w==
 
-"@swc/core-linux-arm-gnueabihf@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-linux-arm-gnueabihf/-/core-linux-arm-gnueabihf-1.16.31.tgz#c0b1a8b5a8ac7a4b5ecba92385bdeee6e987d373"
-  integrity sha512-sGH6ncuD/i+DT5o+oNMZOQivczFl37Cv/eKsyK3W26Y/zXNQ8bIyUNnPqCewGhXsaVfuyEwHja4Kly7tct11xg==
+"@swc/core-linux-arm-gnueabihf@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-linux-arm-gnueabihf/-/core-linux-arm-gnueabihf-1.16.32.tgz#058bd9eb364bc1c6acb0b8ee4d585b7faff07b7b"
+  integrity sha512-jbq0yBTS0LI34VHdJgjl71/AvR8H5ge5AnDBZnR1Bs4U9MH+e8wwdnJK7oGiURaTa5yw75q6NUuNBJfNN8bWlQ==
 
-"@swc/core-linux-arm64-gnu@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-linux-arm64-gnu/-/core-linux-arm64-gnu-1.16.31.tgz#f08814ea7d75881fe10fc13c50257d5a628e3104"
-  integrity sha512-TpHFuaV2VH1YNtucHE3X+BMr9CW0ZY4DgH3EKhqxGwu0nOD6IC/g3U14toqnaYJMF8oE1ShaGigeJNZ8YgdPIQ==
+"@swc/core-linux-arm64-gnu@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-linux-arm64-gnu/-/core-linux-arm64-gnu-1.16.32.tgz#d5eb6badb4fb9a4e2f1ba0264829a589254adb72"
+  integrity sha512-cNOxIINqjw1alRGiWOXZr9RKXOGJWuqI3z+lsDXGujyb+rA7uyN3/y1rQnymTXiJg0Vnn7nHlmqLWaaBG8psFA==
 
-"@swc/core-linux-arm64-musl@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-linux-arm64-musl/-/core-linux-arm64-musl-1.16.31.tgz#7106e410c3453c1fe8ed9e57b530866c45cc3747"
-  integrity sha512-OmL1/npbQLg6T0SLMArdGoTsc+5sSj8nWA6xTO+qqYGnTVclkKVjt66eQWgbgECGRZOfugxMOq3ODQ0pHFWsWw==
+"@swc/core-linux-arm64-musl@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-linux-arm64-musl/-/core-linux-arm64-musl-1.16.32.tgz#b3c36202c3bf9827f764156488e0efbf53dc32b2"
+  integrity sha512-R6rKySbblW1WO7LLlTFrMloCoS6A0OULhWMYBJO828vxN8wNp8cO5zp/fWLhfmqXp3dWN6WNn59XIo4vDW2ZiQ==
 
-"@swc/core-linux-ppc64-gnu@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-linux-ppc64-gnu/-/core-linux-ppc64-gnu-1.16.31.tgz#04061e8c4e27cc5039133ffaf2acad84f48e00f1"
-  integrity sha512-CGM2g6sFGvKG9cOYbW9zb/p2qU9BLcBiLMoTiNzn5HHObvgZ2XB/3ooYvH+dE2wc790Kf9aH2XGbOHFYSOhZ7g==
+"@swc/core-linux-ppc64-gnu@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-linux-ppc64-gnu/-/core-linux-ppc64-gnu-1.16.32.tgz#d25ac2b5fe14ac4f8757217f4b1f8fa4fda401ca"
+  integrity sha512-jb4lVb550nc2UJNF8m9IY5I7jXEywcz29gkd8Q9Y6njOCBM2YuHmO0iT8L6Y6tgJU9IDDOrJVLZI7r/40VZJAA==
 
-"@swc/core-linux-s390x-gnu@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-linux-s390x-gnu/-/core-linux-s390x-gnu-1.16.31.tgz#04ac8a54d0164e38530985308d8c59e0f0def9b6"
-  integrity sha512-8N33/3IPZP9mkIwbqW7fET2zsw7dRS7kYpchO98XUFvRrmXIFO1puCfM2hzw8/qVGcPNbz9w1XkuiL7+/op/cw==
+"@swc/core-linux-s390x-gnu@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-linux-s390x-gnu/-/core-linux-s390x-gnu-1.16.32.tgz#a5b32396abc81d5ba84d7849e2376853780e8264"
+  integrity sha512-2QRP2x6pvj5vsuPKbUJSAr3q5dK5KyZRijktqPsRBvyeQ0Cs+1hpZV5HKujE8v/4arjusUaSv3IKJkGjj0SS1A==
 
-"@swc/core-linux-x64-gnu@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-linux-x64-gnu/-/core-linux-x64-gnu-1.16.31.tgz#47846ac1fffc0230c51f003af649f10ba796f3f2"
-  integrity sha512-+q5W0T0jUIS0GX6h73PVfN2Nj1BpUoMuCouend7K48+BEIxj2fM4IxKD49ymHRmUeYWbSNVk2SovCPOC0iAF/w==
+"@swc/core-linux-x64-gnu@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-linux-x64-gnu/-/core-linux-x64-gnu-1.16.32.tgz#3e31d39cc89a4c99a8bb6ffa4fe2afe1506cfc39"
+  integrity sha512-phAKjJ/nII379zPLQA1fDSga/X6XmzdmRGijDquVyQSxA8l59Q28T8gT16TSWrubv1MycybN66tJ8llNBQQyMg==
 
-"@swc/core-linux-x64-musl@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-linux-x64-musl/-/core-linux-x64-musl-1.16.31.tgz#0d5e53e641ef28a348a6e8858213ec88142f816d"
-  integrity sha512-yoKdJeDV4h8XtSA4rqFembhjYA3LS0aG17yjgkhl8xYV8PFMvV+BZNqC8SlbHfXgz20ooWppT/BqVXkQhLvMZQ==
+"@swc/core-linux-x64-musl@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-linux-x64-musl/-/core-linux-x64-musl-1.16.32.tgz#c5f0bc33c3cbc6a34fd0028c24cd3cf4405fec06"
+  integrity sha512-VOJRYrH5oJ6wJb+KPaHUvrAfhCxVTMnylcgZJdANiHmrsh7aEHYA8vp0mFrzkrwV2MB1qmsgl/pofTjyc6AqUA==
 
-"@swc/core-win32-arm64-msvc@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-win32-arm64-msvc/-/core-win32-arm64-msvc-1.16.31.tgz#65681c00e3b2dd69186c7b25568eeef59fdc8321"
-  integrity sha512-jKNRSl4km/vY04DyZMWpt57Pyn8i8DPR0Y5+3j0lMs6qv6cxpYWVAKOuAhH/NUQUJEx85QmfFCpf2Bkp9k7LSQ==
+"@swc/core-win32-arm64-msvc@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-win32-arm64-msvc/-/core-win32-arm64-msvc-1.16.32.tgz#4ad675230f080674770d7d0d52fba5ad2a5524f5"
+  integrity sha512-2Y2Y5Id0GrJTch/BywfrHMwDkXFaXEav4+EqyYRjHdO92xrCGGTO7kE8oRFIgshvMFtGNidUKJ7OTGDRHL1LTg==
 
-"@swc/core-win32-ia32-msvc@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-win32-ia32-msvc/-/core-win32-ia32-msvc-1.16.31.tgz#213fa3b33cb3966dc916cdb069d7fe1c4dc04fdd"
-  integrity sha512-lLJmewmSpeehj7jz5E6KHEcFohb/9Uf3l1F5ryg9RPMy0laPCP5HqhhSQujrjwiCURQba2SWapaiUaKC8ISEUw==
+"@swc/core-win32-ia32-msvc@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-win32-ia32-msvc/-/core-win32-ia32-msvc-1.16.32.tgz#f728a96c06e832cb6bccca26fc368935e83f9c0e"
+  integrity sha512-2IN98hhLetfvZ89RPH4d00s3tLaHX0K4JNuHbNTqUkq+CSfcEp9jAv3mdta9NEc8LLGWvvrPICqw3u2D2/1gRA==
 
-"@swc/core-win32-x64-msvc@1.16.31":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core-win32-x64-msvc/-/core-win32-x64-msvc-1.16.31.tgz#f82194d145ae97f05d46df14608b2d0fc3131b7e"
-  integrity sha512-txCwGIhtQtYk9RbP+2Cs1yLCgsgavyhg2mLiqbE7yD0vCq12jN+WqaWg/J+AJtK//PG+Exd6wElgLxZiaHJeSw==
+"@swc/core-win32-x64-msvc@1.16.32":
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core-win32-x64-msvc/-/core-win32-x64-msvc-1.16.32.tgz#7bee9531cfcd8df2f3be054e19e6fedca40309cb"
+  integrity sha512-H0oILS87w3DRoLkY4GoqnFtzH8HccorohYQWIl3+fhX1KD6cnzlPxetrmvev5aQuMrNjDo/SjybZ1NJTqIRIjQ==
 
 "@swc/core@^1.15.2":
-  version "1.16.31"
-  resolved "https://registry.yarnpkg.com/@swc/core/-/core-1.16.31.tgz#eabe3e3fae9dcf35d236244e2093335b9990bac8"
-  integrity sha512-TKiYGmFJSgG6/iqXLk0GQz60TobfZ0afWzibSdmYlS9Djl6d/v/r26QssWtM0iZj+dzj8IJriAGvsqtMc/xiyA==
+  version "1.16.32"
+  resolved "https://registry.yarnpkg.com/@swc/core/-/core-1.16.32.tgz#e9ef2458dfb839aa8179c5ba06cb04ebda6294f7"
+  integrity sha512-9Uv5eN+g/uyEm6wTfjUoXy4a52eXzrNmPPIxxYtw4/HykOj1muMrL9J786NTbIsoJtwrgUklC0HyI1hGF/OOyQ==
   dependencies:
     "@swc/counter" "^0.1.3"
     "@swc/types" "^0.1.28"
   optionalDependencies:
-    "@swc/core-darwin-arm64" "1.16.31"
-    "@swc/core-darwin-x64" "1.16.31"
-    "@swc/core-linux-arm-gnueabihf" "1.16.31"
-    "@swc/core-linux-arm64-gnu" "1.16.31"
-    "@swc/core-linux-arm64-musl" "1.16.31"
-    "@swc/core-linux-ppc64-gnu" "1.16.31"
-    "@swc/core-linux-s390x-gnu" "1.16.31"
-    "@swc/core-linux-x64-gnu" "1.16.31"
-    "@swc/core-linux-x64-musl" "1.16.31"
-    "@swc/core-win32-arm64-msvc" "1.16.31"
-    "@swc/core-win32-ia32-msvc" "1.16.31"
-    "@swc/core-win32-x64-msvc" "1.16.31"
+    "@swc/core-darwin-arm64" "1.16.32"
+    "@swc/core-darwin-x64" "1.16.32"
+    "@swc/core-linux-arm-gnueabihf" "1.16.32"
+    "@swc/core-linux-arm64-gnu" "1.16.32"
+    "@swc/core-linux-arm64-musl" "1.16.32"
+    "@swc/core-linux-ppc64-gnu" "1.16.32"
+    "@swc/core-linux-s390x-gnu" "1.16.32"
+    "@swc/core-linux-x64-gnu" "1.16.32"
+    "@swc/core-linux-x64-musl" "1.16.32"
+    "@swc/core-win32-arm64-msvc" "1.16.32"
+    "@swc/core-win32-ia32-msvc" "1.16.32"
+    "@swc/core-win32-x64-msvc" "1.16.32"
 
 "@swc/counter@^0.1.3":
   version "0.1.3"
@@ -350,18 +350,18 @@ ajv-formats@^3.0.1:
     ajv "^8.0.0"
 
 ajv-keywords@^5.1.0:
-  version "5.1.0"
-  resolved "https://registry.yarnpkg.com/ajv-keywords/-/ajv-keywords-5.1.0.tgz#69d4d385a4733cdbeab44964a1170a88f87f0e16"
-  integrity sha512-YCS/JNFAUyr5vAuhk1DWm1CBxRHW9LbJ2ozWeemrIqpbsqKjHVxYPyi5GC0rjZIT5JxJ3virVTS8wk4i/Z+krw==
+  version "5.2.0"
+  resolved "https://registry.yarnpkg.com/ajv-keywords/-/ajv-keywords-5.2.0.tgz#4e48967fd3041f9dd29ceac659597f01b6a30c4c"
+  integrity sha512-dfljBsGviY8smyQhnwG2g+uvBUKffen07BOEnNG9LC4SbhmTphazg/7Yyrxc87Mm8OzwYWr8uRmJwUX2WgNp9Q==
   dependencies:
     fast-deep-equal "^3.1.3"
 
 ajv@^8.0.0, ajv@^8.20.0:
-  version "8.20.0"
-  resolved "https://registry.yarnpkg.com/ajv/-/ajv-8.20.0.tgz#304b3636add88ba7d936760dd50ece006dea95f9"
-  integrity sha512-Thbli+OlOj+iMPYFBVBfJ3OmCAnaSyNn4M1vz9T6Gka5Jt9ba/HIR56joy65tY6kx/FCF5VXNB819Y7/GUrBGA==
+  version "8.21.0"
+  resolved "https://registry.yarnpkg.com/ajv/-/ajv-8.21.0.tgz#05db1e02490dee4a3c456ae5da516268010e5e85"
+  integrity sha512-Eyl0v5TPG03C86vR1zCZ0FWzVkgnLBKhjRcw9UgatB4nKgQtjdyJkfz2ZZtELcr8Mi/8hYgaHs8dDN5vRkwgTA==
   dependencies:
-    fast-deep-equal "^3.1.3"
+    fast-deep-equal "^3.1.5"
     fast-uri "^3.0.1"
     json-schema-traverse "^1.0.0"
     require-from-string "^2.0.2"
@@ -459,10 +459,10 @@ escalade@^3.1.1:
   resolved "https://registry.yarnpkg.com/escalade/-/escalade-3.2.0.tgz#011a3f69856ba189dffa7dc8fcce99d2a87903e5"
   integrity sha512-WUj2qlxaQtO4g6Pq5c29GTcWGDyd8itL8zTlipgECz3JesAiiOKotd8JU6otB3PACgG6xkJUyVhboMS+bje/jA==
 
-fast-deep-equal@^3.1.3:
-  version "3.1.3"
-  resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz#3a7d56b559d6cbc3eb512325244e619a65c6c525"
-  integrity sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==
+fast-deep-equal@^3.1.3, fast-deep-equal@^3.1.5:
+  version "3.1.5"
+  resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.5.tgz#f6c0eacb056bf6389a851a1a5cb8ea7a2e82f763"
+  integrity sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==
 
 fast-uri@^3.0.1:
   version "3.1.9"
@@ -536,9 +536,9 @@ js-yaml@^4.1.0:
     argparse "^2.0.1"
 
 json-schema-traverse@^1.0.0:
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz#ae7bcb3656ab77a73ba5c49bf654f38e6b6860e2"
-  integrity sha512-NM8/P9n3XjXhIZn1lLhkFaACTOURQXjWhV4BA/RnOv8xvgqtqpAX9IO4mRQxSx1Rlo4tqzeqb0sOlruaOy3dug==
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/json-schema-traverse/-/json-schema-traverse-1.1.0.tgz#4d3bc117e252219f077621ac5964f496ccc3ab3e"
+  integrity sha512-//F+WGC8uFp9ueYWUKQhHohF6O7Gud7No1BI/o8OsZ/i/m3AshiQbfgyz3tsTrdpATdM9o8/ngzoK2OmGRGeWw==
 
 json5@^1.0.1:
   version "1.0.2"
@@ -691,9 +691,9 @@ rspack-manifest-plugin@^5.1.0:
     "@rspack/lite-tapable" "^1.0.1"
 
 sass-loader@17:
-  version "17.1.1"
-  resolved "https://registry.yarnpkg.com/sass-loader/-/sass-loader-17.1.1.tgz#755fb6703c4db02d012706e96b76e9f09ae1deb2"
-  integrity sha512-/0DqgO+5tTsXYdbnErt5XzPbRQqD+49brZ8+vKnzOTIRbrgPlPJGghGVFq6xgAjv9pf2TLHvLdrgEYYPEKGtGQ==
+  version "17.2.0"
+  resolved "https://registry.yarnpkg.com/sass-loader/-/sass-loader-17.2.0.tgz#4e36e72aec0b6255cbfba91f5c1c8a7a1b15d3e8"
+  integrity sha512-GEelx0yU36eZQtl4dUPnS7aDswkC3OMyCok6RG5XFJNpDr5Pvs2RPGauxHCXwosClo82yQ0Yb74Cjx5LQnU4iA==
 
 sass@^1.49.7:
   version "1.109.0"
@@ -707,9 +707,9 @@ sass@^1.49.7:
     "@parcel/watcher" "^2.4.1"
 
 schema-utils@^4.0.0:
-  version "4.8.7"
-  resolved "https://registry.yarnpkg.com/schema-utils/-/schema-utils-4.8.7.tgz#5a3b1b7fe4f0fa28aaec82dfe8c0f81ed9e347af"
-  integrity sha512-TL0+BLZQMYoG5cSl7jn7SnQKYXMZPrffVBvvQHI47awo/mYo708xdEepGvK6LZ+Y1in9lo7EfcrO7R//OQifZQ==
+  version "4.8.8"
+  resolved "https://registry.yarnpkg.com/schema-utils/-/schema-utils-4.8.8.tgz#559bd6757706c21605d2f61316d701715945f105"
+  integrity sha512-wwFYd8/1KlKvV3MV5zGIr0EjWXyex+2OMrtQSDmhtQDLOYeTpW03esDLL5gYpkSeu8umKhz/0yn5XeO5LHV60g==
   dependencies:
     "@types/json-schema" "^7.0.15"
     ajv "^8.20.0"
